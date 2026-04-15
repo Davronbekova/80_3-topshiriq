@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Queue Registration</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        button { padding: 10px 20px; margin: 10px; }
+        input { padding: 8px; margin: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Hospital Queue Registration</h1>
+    <button id="connectWallet">Connect Wallet</button>
+    <div id="registerForm" style="display:none;">
+        <input type="number" id="paymentAmount" placeholder="Payment in ETH" step="0.01" min="1">
+        <button id="register">Register for Queue</button>
+    </div>
+    <div id="status"></div>
+    <script src="https://cdn.jsdelivr.net/npm/web3@1.7.4/dist/web3.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
